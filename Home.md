@@ -1,4 +1,4 @@
-## K-rauta.ee use cases
+# K-rauta.ee use cases
 
 ## Top of the page
 * About the company
@@ -19,6 +19,10 @@
 * Registering and logging in
 * Liked products
 * Cart
+
+## Cart
+* products in the cart
+* total
 
 ## Registering and logging in
 * Log in with Mobile-id, Smart-id, or E-mail
